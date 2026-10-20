@@ -1,0 +1,1 @@
+Open index.html in a browser. Run python analysis.py to reproduce model results. Dependencies: pandas, scikit-learn. Dataset: UCI Breast Cancer Wisconsin (Diagnostic), available in scikit-learn. The CSV is a direct export of the built-in dataset with the target renamed diagnosis.
